@@ -1,7 +1,8 @@
+>User `admin` is created at first startup with password `admin123` !
+
 ### 1) Requirements:
 * JDK 8+ (Works with Java 12 as well)
 * NodeJs + NPM
-* MongoDB-Server
 * Docker for MongoDB-Server (recommended)
 * Angular CLI
 * VS-Studio Code (recommended)
@@ -14,7 +15,7 @@
 
 ### 2.2) Working with backend:
 
-You will need a runing Mongo-DB-Server (without login at the moment) on default-port (I reccommend running this server dockerized)!
+You won't need a db-server anymore, because the config defaults to sqlite!
 
 The backend is am Maven-Project, so make sure you installed all dependencies.
 
