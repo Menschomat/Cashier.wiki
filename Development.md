@@ -3,7 +3,6 @@
 ### 1) Requirements:
 * JDK 8+ (Works with Java 12 as well)
 * NodeJs + NPM
-* Docker for MongoDB-Server (recommended)
 * Angular CLI
 * VS-Studio Code (recommended)
 * IntelliJ (recommended)
