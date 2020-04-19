@@ -1,6 +1,6 @@
 > Uhhhmm pretty empty here... But the wiki will be filled more and more from time to time.
 
-> User `admin` is created at first startup with password `admin123` !
+> User `admin` is created at first startup with password `cashier` !
 
 Welcome to the Cashier wiki!
 
